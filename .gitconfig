@@ -1,0 +1,6 @@
+[user]
+	name = Jaya Haddad
+	email = ivshatybrirosevin@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
